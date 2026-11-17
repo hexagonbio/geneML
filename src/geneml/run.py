@@ -34,7 +34,7 @@ def run_geneML(params: Params) -> None:
     if result.genes_by_contig_id:
         logger.info('Writing gene predictions to %s', params.outpath)
         write_gff_file(contigs, result.genes_by_contig_id, params.outpath,
-                       result.mean_gene_score)
+                       result.gene_score_threshold, result.mean_gene_score)
 
         if params.output_genes or params.output_proteins:
             original_contigs = {record.id: str(record.seq) for record in seqio.parse(params.inpath)}

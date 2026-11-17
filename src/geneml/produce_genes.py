@@ -392,19 +392,17 @@ def get_dynamic_threshold(transcripts_by_contig_id: dict[str, list[Transcript]],
     return float(threshold)
 
 
-def filter_by_dynamic_threshold(transcripts_by_contig_id: dict[str, list[Transcript]],
-                                fallback_threshold: float) -> dict[str, list[Transcript]]:
+def filter_by_threshold(transcripts_by_contig_id: dict[str, list[Transcript]],
+                        threshold: float) -> dict[str, list[Transcript]]:
     """Filter transcripts by a dynamically determined score threshold.
 
     Args:
         transcripts_by_contig_id: Dictionary mapping contig IDs to lists of Transcript objects
-        fallback_threshold: Threshold to use if dynamic calculation is not possible
+        threshold: Threshold to use for filtering
 
     Returns:
         Dictionary mapping contig IDs to lists of Transcript objects that pass the dynamic threshold
     """
-    threshold = get_dynamic_threshold(transcripts_by_contig_id, fallback_threshold)
-
     filtered_transcripts_by_contig_id = {}
     for contig_id, transcripts in transcripts_by_contig_id.items():
         filtered_transcripts = [t for t in transcripts if t.score >= threshold]

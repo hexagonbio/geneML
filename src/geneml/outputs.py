@@ -105,13 +105,14 @@ def build_gff_coords(contig_id: str, gene: Gene, source: str, offset: int = 0) -
 
 
 def write_gff_file(contigs: dict[str, str], results: dict[str, list[Gene]], outpath: str,
-                   mean_gene_score: float | None = None) -> None:
+                   gene_score_threshold: float, mean_gene_score: float | None = None) -> None:
     """Write predicted genes and transcripts to a GFF3 file.
 
     Args:
         contigs: Mapping from contig IDs to sequences.
         results: Mapping from contig IDs to predicted genes.
         outpath: Output file path.
+        gene_score_threshold: Threshold used for filtering gene calls.
         mean_gene_score: Mean score across all genes, if available.
 
     Returns:
@@ -120,6 +121,7 @@ def write_gff_file(contigs: dict[str, str], results: dict[str, list[Gene]], outp
     gff_version = "3.1.26"
     gff_header = ' '.join(['##gff-version', gff_version])
     all_gff_rows = [(gff_header,)]
+    all_gff_rows.append((f'##geneml-gene-score-threshold {gene_score_threshold:.2f}',))
     if mean_gene_score is not None:
         all_gff_rows.append((f'##geneml-mean-gene-score {mean_gene_score:.3f}',))
 

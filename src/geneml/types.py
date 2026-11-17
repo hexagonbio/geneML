@@ -165,6 +165,7 @@ class GenomeResult:
     """Genome-wide gene prediction results."""
 
     genes_by_contig_id: dict[str, list[Gene]]
+    gene_score_threshold: float     # threshold used for filtering gene calls
     segs: list[str] | None = None   # representation of model scores, debug only
 
     @property

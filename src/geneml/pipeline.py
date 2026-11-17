@@ -15,7 +15,8 @@ from geneml.params import Params, Strand
 from geneml.produce_genes import (
     assign_transcripts_to_genes,
     build_transcripts,
-    filter_by_dynamic_threshold,
+    filter_by_threshold,
+    get_dynamic_threshold,
     run_model,
 )
 from geneml.tf_setup import configure_threads
@@ -184,12 +185,16 @@ def process_genome(contigs: dict[str, str], params: Params,
                 if contig_id in segs_by_contig_id]
 
     logger.info('Finished processing all contigs')
+    fallback_threshold = params.min_gene_score
     if params.dynamic_scoring:
         logger.info('Filtering gene calls by dynamic threshold')
-        transcripts_by_contig_id = filter_by_dynamic_threshold(transcripts_by_contig_id,
-                                                               params.min_gene_score)
+        threshold = get_dynamic_threshold(transcripts_by_contig_id, fallback_threshold)
+        transcripts_by_contig_id = filter_by_threshold(transcripts_by_contig_id, threshold)
+    else:
+        threshold = fallback_threshold
     genes_by_contig_id = assign_transcripts_to_genes(transcripts_by_contig_id,
                                                      params.gene_id_prefix)
 
     return GenomeResult(genes_by_contig_id=genes_by_contig_id,
+                        gene_score_threshold=threshold,
                         segs=all_segs)
