@@ -20,7 +20,7 @@ Use this skill for Git work that changes a branch or pull request in this reposi
 - Before committing, inspect the full diff and staged diff, run `git diff --check`, and ensure unrelated or generated files are not included.
 - Run the repository's relevant formatter, linter, targeted tests, and task-specific smoke checks. For PR work, include the checks required by repository CI. Do not claim a check passed unless it completed successfully. Add tests when the task calls for them or when needed to verify the requested behavior.
 - Stage only intended paths. Use a clear commit message that describes the change.
-- Organize each PR into self-contained commits by topic. Fold formatting and lint fixes into the commits that introduced the affected changes. Keep standalone lint commits for independently scoped cleanup.
+- For PRs covering multiple topics, organize commits into self-contained changes by topic. Fold formatting and lint fixes into the commits that introduced the affected changes. Keep standalone lint commits for independently scoped cleanup. For a single-topic PR that will be squash-merged, follow-up commits can stay separate unless a reviewer requests a cleanup.
 
 ## Update the branch and pull request
 
