@@ -57,11 +57,17 @@ jobs:
           PY
             exit "$status"
           fi
-          if [ ! -s smoke.seg ]; then
-            echo "::error::geneML exited successfully but did not create smoke.seg"
-            exit 1
-          fi
-          if ! grep -q '^#track ' smoke.seg; then
-            echo "::error::smoke.seg is missing its SEG track header"
-            exit 1
-          fi
+      - name: Validate model score output
+        run: python tests/validate_smoke_output.py smoke.seg tests/fixtures/smoke.fasta
+      - name: Compare MiBIG gene cluster predictions with annotation
+        run: |
+          geneml tests/fixtures/BGC0003094.fasta \
+            --output mibig.gff3 \
+            --cores 1 \
+            --min-gene-score 0.5
+          python tests/validate_mibig_smoke.py \
+            mibig.gff3 \
+            tests/fixtures/BGC0003094.reference.gff3
+          python tests/validate_gff_baseline.py \
+            mibig.gff3 \
+            tests/fixtures/BGC0003094.geneml-baseline.gff3

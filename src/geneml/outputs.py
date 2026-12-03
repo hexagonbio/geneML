@@ -231,10 +231,10 @@ def build_prediction_scores_seg(contig_id: str, preds: np.ndarray, rc_preds: np.
     for j in range(2):
         strand = strands[j]
         p = ps[j]
-        last_score = -100
-        last_i = -1
         for name, (typ1, typ2) in name_to_types.items():
             score_threshold = score_thresholds[name]
+            last_score = -100
+            last_i = -1
             for i in range(num_bases):
                 score1 = p[typ1, i]
                 score2 = p[typ2, i]
@@ -249,6 +249,11 @@ def build_prediction_scores_seg(contig_id: str, preds: np.ndarray, rc_preds: np.
                         lines.append(row)
                     last_score = score
                     last_i = i
+            if last_i >= 0:
+                with objmode(row="unicode_type"):
+                    cols = (name + strand, contig_id, last_i, num_bases, last_score)
+                    row = '\t'.join(map(str, cols))
+                lines.append(row)
 
     return '\n'.join(lines)
 

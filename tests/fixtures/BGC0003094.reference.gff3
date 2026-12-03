@@ -1,0 +1,54 @@
+##gff-version 3
+##sequence-region BGC0003094 1 27529
+# Annotation: MIBiG BGC0003094.1, downloaded from https://mibig.secondarymetabolites.org/repository/BGC0003094.1/BGC0003094.gbk
+# Original GenBank record: OR063823.1; MIBiG data are CC BY 4.0 (https://mibig.secondarymetabolites.org/).
+BGC0003094	MIBiG	gene	667	8505	.	-	.	ID=prosJ.gene;Name=prosJ
+BGC0003094	MIBiG	mRNA	667	8505	.	-	.	ID=prosJ.mRNA;Parent=prosJ.gene;Name=prosJ
+BGC0003094	MIBiG	exon	667	7839	.	-	.	ID=prosJ.mRNA.exon1;Parent=prosJ.mRNA
+BGC0003094	MIBiG	exon	7906	8505	.	-	.	ID=prosJ.mRNA.exon2;Parent=prosJ.mRNA
+BGC0003094	MIBiG	gene	8969	10711	.	+	.	ID=prosK.gene;Name=prosK
+BGC0003094	MIBiG	mRNA	8969	10711	.	+	.	ID=prosK.mRNA;Parent=prosK.gene;Name=prosK
+BGC0003094	MIBiG	exon	8969	9091	.	+	.	ID=prosK.mRNA.exon1;Parent=prosK.mRNA
+BGC0003094	MIBiG	exon	9152	10711	.	+	.	ID=prosK.mRNA.exon2;Parent=prosK.mRNA
+BGC0003094	MIBiG	gene	11190	12755	.	-	.	ID=prosA.gene;Name=prosA
+BGC0003094	MIBiG	mRNA	11190	12755	.	-	.	ID=prosA.mRNA;Parent=prosA.gene;Name=prosA
+BGC0003094	MIBiG	exon	11190	12629	.	-	.	ID=prosA.mRNA.exon1;Parent=prosA.mRNA
+BGC0003094	MIBiG	exon	12684	12755	.	-	.	ID=prosA.mRNA.exon2;Parent=prosA.mRNA
+BGC0003094	MIBiG	gene	13300	14300	.	+	.	ID=prosB.gene;Name=prosB
+BGC0003094	MIBiG	mRNA	13300	14300	.	+	.	ID=prosB.mRNA;Parent=prosB.gene;Name=prosB
+BGC0003094	MIBiG	exon	13300	13354	.	+	.	ID=prosB.mRNA.exon1;Parent=prosB.mRNA
+BGC0003094	MIBiG	exon	13417	14300	.	+	.	ID=prosB.mRNA.exon2;Parent=prosB.mRNA
+BGC0003094	MIBiG	gene	14563	15700	.	-	.	ID=prosC.gene;Name=prosC
+BGC0003094	MIBiG	mRNA	14563	15700	.	-	.	ID=prosC.mRNA;Parent=prosC.gene;Name=prosC
+BGC0003094	MIBiG	exon	14563	14903	.	-	.	ID=prosC.mRNA.exon1;Parent=prosC.mRNA
+BGC0003094	MIBiG	exon	14977	15700	.	-	.	ID=prosC.mRNA.exon2;Parent=prosC.mRNA
+BGC0003094	MIBiG	gene	16391	16968	.	+	.	ID=prosD.gene;Name=prosD
+BGC0003094	MIBiG	mRNA	16391	16968	.	+	.	ID=prosD.mRNA;Parent=prosD.gene;Name=prosD
+BGC0003094	MIBiG	exon	16391	16399	.	+	.	ID=prosD.mRNA.exon1;Parent=prosD.mRNA
+BGC0003094	MIBiG	exon	16459	16968	.	+	.	ID=prosD.mRNA.exon2;Parent=prosD.mRNA
+BGC0003094	MIBiG	gene	17964	19017	.	+	.	ID=prosG.gene;Name=prosG
+BGC0003094	MIBiG	mRNA	17964	19017	.	+	.	ID=prosG.mRNA;Parent=prosG.gene;Name=prosG
+BGC0003094	MIBiG	exon	17964	18005	.	+	.	ID=prosG.mRNA.exon1;Parent=prosG.mRNA
+BGC0003094	MIBiG	exon	18163	19017	.	+	.	ID=prosG.mRNA.exon2;Parent=prosG.mRNA
+BGC0003094	MIBiG	gene	19361	20794	.	-	.	ID=prosF.gene;Name=prosF
+BGC0003094	MIBiG	mRNA	19361	20794	.	-	.	ID=prosF.mRNA;Parent=prosF.gene;Name=prosF
+BGC0003094	MIBiG	exon	19361	19677	.	-	.	ID=prosF.mRNA.exon1;Parent=prosF.mRNA
+BGC0003094	MIBiG	exon	19731	20179	.	-	.	ID=prosF.mRNA.exon2;Parent=prosF.mRNA
+BGC0003094	MIBiG	exon	20272	20522	.	-	.	ID=prosF.mRNA.exon3;Parent=prosF.mRNA
+BGC0003094	MIBiG	exon	20606	20794	.	-	.	ID=prosF.mRNA.exon4;Parent=prosF.mRNA
+BGC0003094	MIBiG	gene	22758	24158	.	+	.	ID=prosH.gene;Name=prosH
+BGC0003094	MIBiG	mRNA	22758	24158	.	+	.	ID=prosH.mRNA;Parent=prosH.gene;Name=prosH
+BGC0003094	MIBiG	exon	22758	24158	.	+	.	ID=prosH.mRNA.exon1;Parent=prosH.mRNA
+BGC0003094	MIBiG	gene	25031	27498	.	+	.	ID=prosI.gene;Name=prosI
+BGC0003094	MIBiG	mRNA	25031	27498	.	+	.	ID=prosI.mRNA;Parent=prosI.gene;Name=prosI
+BGC0003094	MIBiG	exon	25031	25189	.	+	.	ID=prosI.mRNA.exon1;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	25232	25300	.	+	.	ID=prosI.mRNA.exon2;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	25357	25377	.	+	.	ID=prosI.mRNA.exon3;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	25427	25439	.	+	.	ID=prosI.mRNA.exon4;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	25660	25707	.	+	.	ID=prosI.mRNA.exon5;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	25767	25973	.	+	.	ID=prosI.mRNA.exon6;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	26050	26177	.	+	.	ID=prosI.mRNA.exon7;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	26233	26374	.	+	.	ID=prosI.mRNA.exon8;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	26440	26820	.	+	.	ID=prosI.mRNA.exon9;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	26876	26985	.	+	.	ID=prosI.mRNA.exon10;Parent=prosI.mRNA
+BGC0003094	MIBiG	exon	27046	27498	.	+	.	ID=prosI.mRNA.exon11;Parent=prosI.mRNA
